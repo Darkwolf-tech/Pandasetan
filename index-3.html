@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>پانداستان | درگاه رسمی دولت ملی پانداستان</title>
+<meta name="description" content="درگاه رسمی دولت خیالی پانداستان؛ وب‌سایتی طنز و داستانی.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="پانداستان | Pandasetan">
+<meta property="og:description" content="Official portal of the fictional Government of Pandasetan (satire). / درگاه رسمی دولت خیالی پانداستان.">
+<meta property="og:locale" content="fa_IR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="theme-color" content="#171717">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--p:#171717;--s:#222;--t:#F3F0E8;--g:#B99A58;--m:#999;--b:#383838}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--p);color:var(--t);font:400 1rem/1.8 'Vazirmatn','DM Sans',sans-serif}
+html[lang=en] body{font-family:'DM Sans','Vazirmatn',sans-serif;line-height:1.7}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--g);outline-offset:3px}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:rgba(23,23,23,.96);border-bottom:1px solid var(--g)}
+.hb{display:flex;align-items:center;gap:16px;height:68px}
+.brand{display:flex;flex-direction:column;line-height:1.2}
+.brand b{font:700 1.15rem 'DM Sans',sans-serif;letter-spacing:.22em;color:var(--g)}
+.brand span{font-size:.75rem;color:var(--m)}
+nav{margin-inline-start:auto}
+nav ul{display:flex;gap:4px;list-style:none}
+nav a{display:block;padding:6px 10px;font-size:.88rem;color:var(--m);border-bottom:1px solid transparent;transition:.2s}
+nav a:hover,nav a.on{color:var(--t);border-color:var(--g)}
+.lang{display:flex;border:1px solid var(--b)}
+.lang button{background:none;border:0;color:var(--m);padding:5px 10px;font:inherit;font-size:.82rem;cursor:pointer}
+.lang button.on{background:var(--g);color:var(--p)}
+.btn{display:inline-block;padding:10px 22px;border:1px solid var(--g);color:var(--g);font:500 .92rem inherit;background:none;cursor:pointer;transition:.2s}
+.btn:hover,.btn.fill{background:var(--g);color:var(--p)}
+.btn.fill:hover{background:var(--t);border-color:var(--t)}
+.burger{display:none;background:none;border:1px solid var(--b);color:var(--t);width:40px;height:36px;font-size:1.1rem;cursor:pointer}
+.hero{padding:110px 0 90px;border-bottom:1px solid var(--b);position:relative}
+.hero:before{content:"";position:absolute;inset-block:0;inset-inline-start:20px;width:1px;background:linear-gradient(var(--g),transparent)}
+.hero h1{font-size:clamp(2rem,5.2vw,3.7rem);font-weight:700;line-height:1.35;max-width:16em;animation:rise 1s both}
+.hero p{max-width:40em;color:var(--m);margin:22px 0 34px;font-size:1.05rem}
+.hero .btns{display:flex;gap:12px;flex-wrap:wrap}
+.satire{display:inline-block;margin-top:34px;padding:5px 12px;border:1px dashed var(--g);font-size:.8rem;color:var(--g)}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+section{padding:84px 0;border-bottom:1px solid var(--b)}
+section.alt{background:var(--s)}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);margin-bottom:10px;display:flex;align-items:center;gap:14px}
+h2:after{content:"";flex:1;height:1px;background:var(--g);opacity:.5}
+.lead{color:var(--m);max-width:44em;margin-bottom:36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{border:1px solid var(--b);border-top:1px solid var(--g);padding:22px;background:var(--p)}
+.alt .card{background:var(--s)}
+.card h3{font-size:1.05rem;color:var(--g);margin-bottom:6px}
+.card p{font-size:.92rem;color:#cfcbc0}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+.sym{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.flag{height:110px;border:1px solid var(--g);display:flex;flex-direction:column;margin-bottom:14px}
+.flag i{flex:1}.flag i:nth-child(1){background:#111}.flag i:nth-child(2){background:var(--g)}.flag i:nth-child(3){background:var(--t)}
+.emb{width:110px;height:110px;border:1px solid var(--g);border-radius:50%;display:grid;place-items:center;margin-bottom:14px;font:700 2rem 'DM Sans';color:var(--g);box-shadow:inset 0 0 0 6px var(--p),inset 0 0 0 7px var(--g)}
+.big{height:110px;display:grid;place-items:center;border:1px solid var(--b);margin-bottom:14px;color:var(--g);font-size:1.15rem;text-align:center;padding:10px}
+.news{display:grid;gap:14px}
+.news article{display:flex;gap:18px;border-inline-start:2px solid var(--g);padding:6px 16px}
+.tag{flex:none;min-width:92px;color:var(--g);font-size:.8rem}
+.tag.br{color:#e0b3a8}
+.mem{border:1px solid var(--g);padding:42px 24px;text-align:center}
+.mem .btn{margin:22px 0 10px;font-size:1.05rem;padding:14px 34px}
+.user{direction:ltr;font:500 1.1rem 'DM Sans';color:var(--g)}
+footer{padding:50px 0 30px;background:#111}
+.fg{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+footer h4{color:var(--g);margin-bottom:8px;font-size:.95rem}
+footer li{list-style:none;font-size:.88rem;color:var(--m)}
+footer a:hover{color:var(--t)}
+.cp{margin-top:34px;padding-top:18px;border-top:1px solid var(--b);color:var(--m);font-size:.82rem}
+#top{position:fixed;bottom:22px;inset-inline-end:22px;width:42px;height:42px;border:1px solid var(--g);background:var(--p);color:var(--g);cursor:pointer;opacity:0;pointer-events:none;transition:.3s}
+#top.show{opacity:1;pointer-events:auto}
+@media(max-width:900px){
+.burger{display:block;margin-inline-start:auto}
+nav{display:none;position:absolute;top:68px;inset-inline:0;background:var(--p);border-bottom:1px solid var(--g);padding:10px 20px}
+nav.open{display:block}nav ul{flex-direction:column}
+.hb>.btn{display:none}.fg{grid-template-columns:1fr}.news article{flex-direction:column;gap:2px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header>
+<div class="w hb">
+<a class="brand" href="#home"><b>PANDASETAN</b><span data-i="sub"></span></a>
+<button class="burger" id="bg" aria-label="Menu" aria-expanded="false">☰</button>
+<nav id="nav" aria-label="Main"><ul id="navl"></ul></nav>
+<div class="lang" role="group" aria-label="Language"><button data-l="fa">فارسی</button><button data-l="en">English</button></div>
+<a class="btn" href="#membership" data-i="navMember"></a>
+</div>
+</header>
+<main>
+<div id="home" class="hero"><div class="w">
+<h1 data-i="h1"></h1>
+<p data-i="hp"></p>
+<div class="btns"><a class="btn fill" href="#about" data-i="b1"></a><a class="btn" href="#membership" data-i="b2"></a></div>
+<span class="satire" data-i="sat"></span>
+</div></div>
+
+<section id="about"><div class="w">
+<h2 data-i="nAbout"></h2><p class="lead" data-i="aLead"></p>
+<div class="grid" id="aboutG"></div></div></section>
+
+<section id="government" class="alt"><div class="w">
+<h2 data-i="nGov"></h2><p class="lead" data-i="gLead"></p>
+<div class="grid" id="govG"></div></div></section>
+
+<section id="ministries"><div class="w">
+<h2 data-i="nMin"></h2><p class="lead" data-i="mLead"></p>
+<div class="grid" id="minG"></div></div></section>
+
+<section id="laws" class="alt"><div class="w">
+<h2 data-i="nLaw"></h2><p class="lead" data-i="lLead"></p>
+<div class="grid" id="lawG"></div></div></section>
+
+<section id="symbols"><div class="w">
+<h2 data-i="nSym"></h2><p class="lead" data-i="sLead"></p>
+<div class="sym">
+<div class="card rv"><div class="flag" aria-hidden="true"><i></i><i></i><i></i></div><h3 data-i="s1"></h3><p data-i="s1d"></p></div>
+<div class="card rv"><div class="emb" aria-hidden="true">P</div><h3 data-i="s2"></h3><p data-i="s2d"></p></div>
+<div class="card rv"><div class="big" data-i="mottoBig"></div><h3 data-i="s3"></h3><p data-i="s3d"></p></div>
+<div class="card rv"><div class="big" data-i="curBig"></div><h3 data-i="s4"></h3><p data-i="s4d"></p></div>
+<div class="card rv"><div class="big" data-i="langBig"></div><h3 data-i="s5"></h3><p data-i="s5d"></p></div>
+</div></div></section>
+
+<section id="news" class="alt"><div class="w">
+<h2>OFFICIAL PANDA NATIONAL <span style="color:var(--g);font-family:'DM Sans'">(OPN)</span></h2>
+<p class="lead"><b data-i="opnFa" style="color:var(--t)"></b><br><span data-i="opnD"></span></p>
+<div class="news" id="newsL"></div></div></section>
+
+<section id="membership"><div class="w">
+<div class="mem rv">
+<h2 style="justify-content:center" data-i="mT"></h2>
+<p class="lead" style="margin:0 auto" data-i="mD"></p>
+<a class="btn fill" href="https://ble.ir/ItzRealDragon" target="_blank" rel="noopener noreferrer" data-i="mBtn"></a>
+<div class="user">@ItzRealDragon</div>
+<p style="color:var(--m);font-size:.85rem;margin-top:8px" data-i="mPl"></p>
+</div></div></section>
+
+<section id="contact" class="alt"><div class="w">
+<h2 data-i="nContact"></h2><p class="lead" data-i="cLead"></p>
+<div class="grid">
+<div class="card rv"><h3 data-i="c1"></h3><p data-i="c1d"></p><p class="user" style="margin-top:8px"><a href="https://ble.ir/ItzRealDragon" target="_blank" rel="noopener noreferrer">https://ble.ir/ItzRealDragon</a></p></div>
+<div class="card rv"><h3 data-i="c2"></h3><p data-i="c2d"></p><p class="user" style="margin-top:8px">@ItzRealDragon</p></div>
+</div></div></section>
+</main>
+
+<footer><div class="w">
+<div class="fg">
+<div><h4>PANDASETAN</h4><p style="color:var(--m);font-size:.88rem"><span data-i="fGov"></span><br>Official Panda National (OPN)</p></div>
+<div><h4 data-i="fNav"></h4><ul id="fnav"></ul></div>
+<div><h4 data-i="fCon"></h4><ul><li><a href="https://ble.ir/ItzRealDragon" target="_blank" rel="noopener noreferrer" data-i="fBale"></a></li><li class="user">@ItzRealDragon</li></ul></div>
+</div>
+<p class="cp" data-i="copy"></p>
+</div></footer>
+<button id="top" aria-label="Back to top">↑</button>
+
+<script>
+const T={
+fa:{
+title:"پانداستان | درگاه رسمی دولت ملی پانداستان",
+desc:"درگاه رسمی دولت خیالی پانداستان؛ وب‌سایتی طنز و داستانی شامل وزارتخانه‌ها، قوانین و خبرگزاری رسمی OPN.",
+sub:"دولت ملی پانداستان",
+nav:["آشنایی","دولت","وزارتخانه‌ها","قوانین","نمادها","خبرگزاری","عضویت","تماس"],
+navMember:"درخواست عضویت",
+h1:"به درگاه رسمی دولت پانداستان خوش آمدید",
+hp:"پانداستان کشوری خیالی است که بر پایه نظم، بامبو و بیسکویت بنا شده است. این درگاه، پنجره رسمی دولت به شهروندان، دوستداران و بازدیدکنندگان است.",
+b1:"آشنایی با پانداستان",b2:"درخواست عضویت",
+sat:"هشدار رسمی: پانداستان و تمام قوانین آن کاملاً خیالی و طنز هستند.",
+nAbout:"درباره پانداستان",
+aLead:"معرفی کوتاه سرزمین، تاریخ و آرمان‌های ملی پانداستان.",
+about:[["معرفی کشور","پانداستان کشوری خیالی و آرام در دل جنگل‌های بامبو است که شهروندانش به نظم، خوردن به‌موقع و جلسه‌های طولانی باور دارند."],["تاریخ ملی","طبق روایت رسمی، پانداستان در روزی تأسیس شد که نخستین پاندا تصمیم گرفت به‌جای دویدن دنبال غذا، یک وزارتخانه برای آن بسازد."],["هویت ملی","هویت پانداستانی بر سه ستون استوار است: آرامش، سیاه و سفید بودن (بدون حاشیه) و احترام به ذخایر بامبو."],["ساختار حکومت","نظامی جمهوری‌وار و خیالی با قوای مجریه، مقننه و قضائیه که همگی در حال جلسه‌اند."],["چشم‌انداز ملی","ساختن جامعه‌ای که در آن هیچ پاندایی گرسنه نماند و هیچ جلسه‌ای بدون بیسکویت برگزار نشود."]],
+nGov:"ساختار دولت",gLead:"نهادهای رسمی کشور خیالی پانداستان. این درگاه نام هیچ فرد واقعی را به هیچ سمتی نسبت نمی‌دهد.",
+gov:[["ریاست‌جمهوری","عالی‌ترین مقام اجرایی کشور که مسئول هماهنگی سیاست‌های ملی و نظارت بر ذخایر بامبو است."],["معاونت ریاست‌جمهوری","پشتیبان رئیس‌جمهور در امور اجرایی و جانشین او در صورت غیبت به‌علت چُرت."],["هیئت وزیران","مجمع وزرای کشور برای تصمیم‌گیری درباره سیاست‌های اجرایی و بودجه بیسکویت."],["مجلس ملی","نهاد قانون‌گذاری پانداستان که قوانین ملی را تدوین و تصویب می‌کند."],["قوه قضائیه","نهاد مستقل رسیدگی به اختلافات، از جمله پرونده‌های احتکار بامبو."],["سخنگوی دولت","مرجع اعلام مواضع رسمی دولت به رسانه‌ها از طریق خبرگزاری OPN."]],
+nMin:"وزارتخانه‌ها",mLead:"هشت وزارتخانه خیالی که چرخ‌های دولت پانداستان را می‌چرخانند.",
+min:[["وزارت منابع بامبو","مدیریت، حفاظت و توزیع عادلانه منابع بامبوی کشور."],["وزارت امور خارجه","نمایندگی پانداستان در روابط خیالی با کشورهای دوست و همسایه."],["وزارت دفاع","دفاع از مرزهای ملی با تکیه بر بازدارندگی نرم و کمی غلتیدن."],["وزارت اقتصاد","برنامه‌ریزی اقتصادی و حفظ ارزش ملی «پاندا»."],["وزارت دادگستری","اجرای قوانین ملی و پیگیری تخلفات بامبویی."],["وزارت آموزش","آموزش شهروندان در مهارت‌های جویدن، جلسه‌داری و آرام‌ماندن."],["وزارت ارتباطات","توسعه ارتباطات ملی و حفظ پوشش اینترنت در سراسر جنگل."],["وزارت فرهنگ و رسانه","پاسداری از فرهنگ ملی و هماهنگی با رسانه‌های رسمی."]],
+nLaw:"قوانین ملی",lLead:"تذکر: پانداستان و تمامی قوانین زیر خیالی و صرفاً برای سرگرمی و طنز هستند.",
+law:[["قانون منع احتکار بامبو","نگهداری بامبو بیش از نیاز روزانه ممنوع است؛ متخلفان به مطالعه یک جلسه کامل درباره اشتراک‌گذاری محکوم می‌شوند."],["قانون حمایت از ذخایر ملی بیسکویت","ذخایر ملی بیسکویت خط قرمز است. خوردن بیسکویت ذخیره بدون مجوز، «میان‌وعده غیرمجاز» محسوب می‌شود."],["قانون احترام به نشان ملی","هرگونه بی‌احترامی به نشان ملی، از جمله استفاده از آن به‌جای زیرلیوانی، ممنوع است."],["قانون حفظ نظم در جلسات دولت","صحبت هم‌زمان، چُرت علنی و خوردن بیسکویت بلندصدا در جلسات رسمی ممنوع است."]],
+nSym:"نمادهای ملی",sLead:"نمادهای رسمی پانداستان، ساخته‌شده با متن و CSS.",
+s1:"پرچم ملی",s1d:"سه نوار سیاه، طلایی و سفید به نشانه نظم، ارزش و آرامش.",
+s2:"نشان ملی",s2d:"دایره‌ای دوحلقه‌ای با حرف P، نماد وحدت و جدیت پانداستانی.",
+s3:"شعار ملی",s3d:"شعار رسمی کشور خیالی پانداستان.",mottoBig:"«آرام، سیاه، سفید»",
+s4:"واحد پول ملی",s4d:"واحد پول خیالی پانداستان که فقط در بازی ارزش دارد.",curBig:"پاندا (PND)",
+s5:"زبان‌های رسمی",s5d:"زبان‌های رسمی دولت و درگاه‌های ملی.",langBig:"فارسی | English",
+opnFa:"رسانه رسمی اطلاع‌رسانی پانداستان",opnD:"خبرگزاری رسمی دولت خیالی پانداستان؛ اطلاعیه‌ها، اخبار ملی و بیانیه‌های دولت.",
+news:[["خبر فوری","مجلس ملی با اکثریت قاطع، یک‌ساعت زودتر به زنگ تفریح رفت.",1],["اطلاعیه رسمی","ذخایر ملی بیسکویت در وضعیت «کاملاً امن و نیمه‌پر» اعلام شد.",0],["اخبار ملی","وزارت بامبو از افزایش ۳ درصدی رضایت شهروندان از جویدن خبر داد.",0],["بیانیه دولت","سخنگوی دولت: جلسه فردا حتماً برگزار می‌شود، به شرط بیدار ماندن اعضا.",0]],
+mT:"درخواست عضویت در پانداستان",
+mD:"علاقه‌مندان به عضویت و دریافت تابعیت پانداستان می‌توانند درخواست خود را از طریق دفتر مرکزی ثبت کنند.",
+mBtn:"درخواست عضویت از طریق بله",mPl:"دفتر عضویت دولت در پیام‌رسان بله (Bale)",
+nContact:"تماس",cLead:"ارتباط رسمی با دولت پانداستان تنها از طریق بله انجام می‌شود.",
+c1:"دفتر عضویت دولت در بله",c1d:"ثبت درخواست عضویت و دریافت تابعیت خیالی.",
+c2:"ارتباط رسمی از طریق بله",c2d:"تمام مکاتبات رسمی با دولت از این مسیر انجام می‌شود.",
+fGov:"دولت پانداستان",fNav:"پیوندها",fCon:"دفتر عضویت",fBale:"عضویت از طریق بله",
+copy:"تمام حقوق این وب‌سایت متعلق به دولت خیالی پانداستان است.",top:"بازگشت به بالا"
+},
+en:{
+title:"Pandasetan | Official Portal of the National Government",
+desc:"The official portal of the fictional Government of Pandasetan, a satirical website with ministries, laws and the OPN news agency.",
+sub:"National Government of Pandasetan",
+nav:["About","Government","Ministries","Laws","Symbols","News","Membership","Contact"],
+navMember:"Apply for Membership",
+h1:"Welcome to the Official Government of Pandasetan",
+hp:"Pandasetan is a fictional nation built on order, bamboo and biscuits. This portal is the government's official window to citizens, friends and visitors.",
+b1:"Discover Pandasetan",b2:"Apply for Membership",
+sat:"Official notice: Pandasetan and all of its laws are entirely fictional satire.",
+nAbout:"About Pandasetan",
+aLead:"A short introduction to the land, history and ideals of Pandasetan.",
+about:[["Country Introduction","Pandasetan is a calm, fictional country in the heart of the bamboo forests, whose citizens believe in order, timely meals and very long meetings."],["National History","According to the official account, Pandasetan was founded the day the first panda decided to build a ministry instead of chasing food."],["National Identity","Pandastani identity rests on three pillars: calm, being black and white (no fuss), and respect for bamboo reserves."],["Government Structure","A fictional republic-style system with executive, legislative and judicial branches, all currently in session."],["National Vision","Building a society where no panda goes hungry and no meeting is held without biscuits."]],
+nGov:"Government Structure",gLead:"The official institutions of fictional Pandasetan. This portal attributes no real person's name to any office.",
+gov:[["Presidency","The highest executive office, responsible for coordinating national policy and overseeing bamboo reserves."],["Vice Presidency","Supports the President in executive affairs and stands in during absences caused by napping."],["Council of Ministers","The assembly of ministers deciding executive policy and the biscuit budget."],["National Parliament","The legislative body that drafts and passes the nation's laws."],["Judiciary","The independent body that settles disputes, including bamboo hoarding cases."],["Government Spokesperson","The office that announces official positions to the media through the OPN agency."]],
+nMin:"Ministries",mLead:"Eight fictional ministries that keep the wheels of the Pandasetan government turning.",
+min:[["Ministry of Bamboo Resources","Managing, protecting and fairly distributing the nation's bamboo."],["Ministry of Foreign Affairs","Representing Pandasetan in fictional relations with friendly and neighboring nations."],["Ministry of Defense","Defending national borders through soft deterrence and a little rolling."],["Ministry of Economy","Economic planning and protecting the value of the national Panda currency."],["Ministry of Justice","Enforcing national laws and pursuing bamboo-related violations."],["Ministry of Education","Teaching citizens the skills of chewing, chairing meetings and staying calm."],["Ministry of Communications","Developing national communications and keeping internet coverage across the forest."],["Ministry of Culture and Media","Safeguarding national culture and coordinating with official media."]],
+nLaw:"National Laws",lLead:"Notice: Pandasetan and all laws below are fictional and exist purely for fun and satire.",
+law:[["Prohibition of Bamboo Hoarding","Keeping more bamboo than daily needs is forbidden; offenders are sentenced to one full meeting on sharing."],["Protection of National Biscuit Reserves","The national biscuit reserve is a red line. Eating reserve biscuits without a permit counts as an 'unauthorized snack'."],["Respect for the National Emblem","Any disrespect toward the national emblem, including using it as a coaster, is prohibited."],["Order During Government Meetings","Talking over others, open napping and loud biscuit munching are banned during official meetings."]],
+nSym:"National Symbols",sLead:"The official symbols of Pandasetan, built with text and CSS.",
+s1:"National Flag",s1d:"Three bands of black, gold and white for order, value and calm.",
+s2:"National Emblem",s2d:"A double-ringed circle bearing the letter P, symbol of Pandastani unity and seriousness.",
+s3:"National Motto",s3d:"The official motto of fictional Pandasetan.",mottoBig:"“Calm, Black, White”",
+s4:"National Currency",s4d:"The fictional currency of Pandasetan, valuable only in play.",curBig:"Panda (PND)",
+s5:"Official Languages",s5d:"The official languages of the government and national portals.",langBig:"فارسی | English",
+opnFa:"The Official News Agency of Pandasetan",opnD:"The official agency of the fictional Government of Pandasetan: announcements, national news and government statements.",
+news:[["Breaking News","Parliament adjourns for recess one hour early by overwhelming majority.",1],["Official Announcement","National biscuit reserves declared 'completely secure and half full'.",0],["National News","Bamboo Ministry reports a 3% rise in citizen satisfaction with chewing.",0],["Government Statement","Spokesperson: tomorrow's meeting will be held, provided members stay awake.",0]],
+mT:"Apply for Pandasetan Membership",
+mD:"Individuals interested in joining Pandasetan and obtaining fictional citizenship can contact the central membership office.",
+mBtn:"Apply via Bale",mPl:"Government membership office on Bale Messenger",
+nContact:"Contact",cLead:"Official communication with the Government of Pandasetan takes place only through Bale.",
+c1:"Government Membership Office on Bale",c1d:"Submit your membership request and obtain fictional citizenship.",
+c2:"Official Communication via Bale",c2d:"All official correspondence with the government goes through this channel.",
+fGov:"Government of Pandasetan",fNav:"Navigation",fCon:"Membership Office",fBale:"Apply via Bale",
+copy:"All rights reserved by the fictional Government of Pandasetan.",top:"Back to top"
+}};
+const ids=["about","government","ministries","laws","symbols","news","membership","contact"];
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+function cards(id,arr){$(id).innerHTML=arr.map(c=>`<div class="card rv"><h3>${c[0]}</h3><p>${c[1]}</p></div>`).join("")}
+function setLang(l){
+const d=T[l];
+document.documentElement.lang=l;document.documentElement.dir=l==="fa"?"rtl":"ltr";
+document.title=d.title;
+$('meta[name=description]').content=d.desc;
+$('meta[property="og:title"]').content=d.title;
+$('meta[property="og:locale"]').content=l==="fa"?"fa_IR":"en_US";
+$$('[data-i]').forEach(e=>e.textContent=d[e.dataset.i]);
+$("#navl").innerHTML=ids.map((id,i)=>`<li><a href="#${id}">${d.nav[i]}</a></li>`).join("");
+$("#fnav").innerHTML=ids.slice(0,6).map((id,i)=>`<li><a href="#${id}">${d.nav[i]}</a></li>`).join("");
+cards("#aboutG",d.about);cards("#govG",d.gov);cards("#minG",d.min);cards("#lawG",d.law);
+$("#newsL").innerHTML=d.news.map(n=>`<article class="rv"><span class="tag${n[2]?' br':''}">${n[0]}</span><p>${n[1]}</p></article>`).join("");
+$("#top").setAttribute("aria-label",d.top);
+$$('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+try{localStorage.setItem("pl",l)}catch(e){}
+observe();spy();
+}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+function observe(){$$('.rv:not(.in)').forEach(e=>io.observe(e))}
+function spy(){
+const y=scrollY+120;let cur="";
+ids.forEach(id=>{const s=document.getElementById(id);if(s&&s.offsetTop<=y)cur=id});
+$$('#navl a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==="#"+cur));
+$("#top").classList.toggle('show',scrollY>500);
+}
+addEventListener('scroll',spy,{passive:true});
+$$('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+$("#bg").onclick=()=>{const o=$("#nav").classList.toggle('open');$("#bg").setAttribute('aria-expanded',o)};
+$("#nav").onclick=e=>{if(e.target.tagName==="A")$("#nav").classList.remove('open')};
+$("#top").onclick=()=>scrollTo({top:0,behavior:'smooth'});
+let sl="fa";try{sl=localStorage.getItem("pl")||"fa"}catch(e){}
+setLang(T[sl]?sl:"fa");
+</script>
+</body>
+</html>
